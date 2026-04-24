@@ -28,6 +28,35 @@ nav a {
 
 nav a:hover {
     background-color: #d6eadf;
-    scale: 1.1;
-    transition: 0.6s;
+    scale: 1.1; /*tamaño de enlace aumente */
+    transition: 0.6s;/*duracion de la animacion*/
+}
+
+.card img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover; /*para que la imagen no se aplaste*/
+    border-radius: 20px;
+}
+
+.card h3 
+{
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px; /*espacio entre objetos*/
+    margin-top: 50px; /*separar en la parte de arriba */
+    flex-wrap: wrap;
+}
+
+.card h3
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
 }
